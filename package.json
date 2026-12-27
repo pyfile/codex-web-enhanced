@@ -1,13 +1,11 @@
 {
   "name": "codex-web-enhanced",
-  "version": "0.1.0",
-  "description": "Multi-provider web search, URL fetching, GitHub extraction, and local PDF parsing for Codex CLI, with tiered web-search subagents.",
+  "version": "0.3.0",
+  "description": "Multi-provider web search, URL fetching, GitHub extraction, and local PDF parsing MCP tools for Codex CLI.",
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "roles": "node scripts/generate-roles.mjs",
-    "setup": "node scripts/setup.mjs"
+    "build": "node scripts/build.mjs"
   },
   "keywords": [
     "codex",
@@ -15,7 +13,6 @@
     "plugin",
     "mcp",
     "web-search",
-    "subagents",
     "exa",
     "tavily",
     "brave",

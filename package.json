@@ -1,0 +1,42 @@
+{
+  "name": "codex-web-enhanced",
+  "version": "0.1.0",
+  "description": "Multi-provider web search, URL fetching, GitHub extraction, and local PDF parsing for Codex CLI, with tiered web-search subagents.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "roles": "node scripts/generate-roles.mjs",
+    "setup": "node scripts/setup.mjs"
+  },
+  "keywords": [
+    "codex",
+    "codex-cli",
+    "plugin",
+    "mcp",
+    "web-search",
+    "subagents",
+    "exa",
+    "tavily",
+    "brave",
+    "duckduckgo",
+    "fetch"
+  ],
+  "author": "HqPeng",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "defuddle": "0.19.3",
+    "linkedom": "^0.16.0",
+    "p-limit": "^6.1.0",
+    "promise.try": "^2.0.1",
+    "turndown": "^7.2.0",
+    "unpdf": "^1.9.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

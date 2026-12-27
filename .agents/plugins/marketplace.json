@@ -1,0 +1,20 @@
+{
+  "name": "codex-web-enhanced",
+  "interface": {
+    "displayName": "Codex Web Enhanced"
+  },
+  "plugins": [
+    {
+      "name": "codex-web-enhanced",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

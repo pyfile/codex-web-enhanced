@@ -1,0 +1,17 @@
+{
+  "provider": "auto",
+  "retry": 2,
+  "exaApiKey": "",
+  "tavilyApiKey": "",
+  "braveApiKey": "",
+  "serpapiApiKey": "",
+  "firecrawlApiKey": "",
+  "tinyfishApiKey": "",
+  "anysearchApiKey": "",
+  "queritApiKey": "",
+  "fetchRouting": {
+    "providers": ["http", "firecrawl"],
+    "allowRemoteHostedProviders": false
+  },
+  "maxInlineContentChars": 30000
+}

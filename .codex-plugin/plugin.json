@@ -1,0 +1,30 @@
+{
+  "name": "codex-web-enhanced",
+  "version": "0.1.0",
+  "description": "Multi-provider web search, URL fetching, GitHub repo/PR/issue extraction, and local PDF parsing for Codex CLI, with three tiered web-search subagents.",
+  "author": {
+    "name": "HqPeng"
+  },
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "exa",
+    "tavily",
+    "brave",
+    "duckduckgo",
+    "firecrawl",
+    "anysearch",
+    "tinyfish",
+    "serpapi",
+    "querit",
+    "fetch",
+    "subagents"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Codex Web Enhanced",
+    "shortDescription": "Multi-provider web search with tiered research subagents",
+    "longDescription": "Weighted balanced search, all-provider fan-out search, source checking, URL/GitHub/PDF extraction and responseId content retrieval via MCP, plus websearcher / websearcher_deep / websearcher_max subagent roles and mandatory routing rules."
+  }
+}
